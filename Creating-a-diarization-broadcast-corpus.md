@@ -30,6 +30,7 @@ Add all the speakers to one segment and copy over the list then remove them back
      8. Export label file.
 3. Repeat for a new episode.
 4. Turn in the corrected rttm, json, srt, and csv files then get new rttm and video files.
+5. Judy reports the new DER with that week's data.
 
 # reco2spk_num2spk_name
 format
