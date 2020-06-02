@@ -8,6 +8,8 @@ Label speaker turns which last at least 1 minute.
 Each speaker gets their own speaker number per recording.
 
 Add all the speakers to one segment and copy over the list then remove them back all again to create initial list for the csv file.
+
+Unknown speakers get labelled Unknown 01 etc.
 # Process
 1. Generate the proposed rttm files for 28 episodes that week.
 2. Labelling - Gecko
