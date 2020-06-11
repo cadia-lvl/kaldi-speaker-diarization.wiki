@@ -3,7 +3,7 @@
 * rttm files (if you have linux then you can generate the rttm files yourselves)
 * corresponding videos/audio of episode
 # Tips
-Label speaker turns which last at least 1 minute.
+Label speaker turns which last at least 90 seconds.
 
 Each speaker gets their own speaker number per recording.
 
@@ -19,7 +19,7 @@ Unknown speakers get labelled Unknown 01 etc.
      4. Add missing speaker turns.
      5. Correct speaker labels/numbers. Add new ones if necessary
      6. Write down the speaker names which correspond to each speaker number. These go in a csv file.
-     7. Label music, foreign, or noise.
+     7. Label music, foreign language, or noise. They're available as default labels.
      8. Export as json, srt, and rttm.
 2. Labelling - Audacity
      1. Open Audacity
