@@ -13,7 +13,7 @@ Unknown speakers get labelled Unknown 01 etc.
 # Process
 1. Generate the proposed rttm files for 28 episodes that week.
 2. Labelling - Gecko
-     1. Open [Gecko](https://judyfong.github.io/gecko)
+     1. Open [Gecko](https://judyfong.github.io/gecko) If you use the Gecko version linked here then you can save partially corrected files and reload them back into the editor. 
      2. Upload the video file & rttm file
      3. Adjust the segment start and end times to match speaker turns.
      4. Add missing speaker turns.
