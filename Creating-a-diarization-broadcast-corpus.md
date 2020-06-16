@@ -3,7 +3,7 @@
 * rttm files (if you have linux then you can generate the rttm files yourselves)
 * corresponding videos/audio of episode
 # Tips
-Label speaker turns which last at least 90 seconds.
+Label speaker turns which last at least 90 ms. (**CHANGED**)
 
 Each speaker gets their own speaker number per recording.
 
