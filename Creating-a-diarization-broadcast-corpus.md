@@ -17,7 +17,7 @@ There are at least two ways to create the csv file.
 # Process
 1. Generate the proposed rttm files for 28 episodes that week.
 2. Labelling - Gecko
-     1. Open [Gecko](https://judyfong.github.io/gecko) If you use the Gecko version linked here then you can save partially corrected files and reload them back into the editor to edit later. 
+     1. Open [Gecko](https://judyfong.github.io/gecko) If you use the Gecko version linked here then you can save partially corrected json files and reload them back into the editor to edit later. 
      2. Upload the video file & rttm file
      3. Adjust the segment start and end times to match speaker turns.
      4. Add missing speaker turns.
