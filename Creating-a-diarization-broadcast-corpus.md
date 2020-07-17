@@ -11,7 +11,7 @@ Unknown speakers get labelled Unknown 01 etc.
 
 There are at least two ways to create the csv file.
 
-1. Follow Aríel's video called My Movie.mp4. In it he uses VSCode, extension json2csv, and does some formatting.
+1. Follow Aríel's video called My how to make csv SUPEREASY.mp4. In it he uses VSCode, extension json2csv, and does some formatting.
 2. Add all the speakers to one segment in Gecko and copy over the list then remove them back all again to create initial list for the csv file.
 
 # Process
@@ -39,3 +39,21 @@ format
 example
 
 `Fréttirkl1900-5022010T0,1, Bogi Águstsson`
+
+# Frequently Asked Questions (FAQ)
+
+## 1. Do I designate a number for each speaker and if so should all speakers have different numbers?
+Yes all speakers should have different numbers and names for each episode. This means you cannot have multiple speakers with the name "protestor" in the csv file for example. If you are forced to use a name like "protestor" it'd be better to start naming them "Unknown 001", "Unknown 002", Unknown 003", etc.
+
+## 2. Things like noise or music, do those segments also need to be designated with numbers?
+
+No, numbers should only indicate speakers. 
+
+## 3. Is there a way to add more number segment labels?
+
+Yes, if you look at the left side panel there's an option at the bottom. It's just like adding a new speaker.
+
+## 4. "Check regions error" How do I recover from this error?
+
+Sometimes you'll get a check regions error. Sometimes you can see the overlapping errors and can delete it visually. If that is not the case, then you can use the keyboard Shortcuts to go to the region right after the error. Then use the shortcut to go to the Previous region (ctrl + shift + <-) in order to access the region with the error. Then delete the region (Ctrl + backspace/ctrl + del). This can make the error go away. Keep deleting until there are no more regions in that area. Now, if it's a speech segment, you'll have to recreate and relabel that segment.
+Also, you can periodically save your json files and reload them if you encounter an error so that you don't have to start completely from scratch.
